@@ -1,0 +1,6 @@
+{
+  "name": "Aero Drift — Sneaker Colourway Selector",
+  "description": "Interactive full-screen e-commerce hero for the Aero Drift running sneaker line featuring 12 colourways and animated theme transitions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
